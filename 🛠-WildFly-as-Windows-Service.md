@@ -75,7 +75,7 @@ Last but not least, the last configuration should be modified to be accessible t
 
 *  Go to `standalone.xml` configuration file that is saved into `C:\Servers\wildfly-11.0.0.Final\standalone\configuration` PATH and open with Notepad++ or Visual Studio Code
 
-```
+```xml
 <interface name="public">
     <inet-address value="${jboss.bind.address:0.0.0.0}"/>
 </interface>
